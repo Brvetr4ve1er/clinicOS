@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Dr Brahim Cherfia — Omni-Diabétologie">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A6B5A"/>
+      <stop offset="100%" stop-color="#0F4A3E"/>
+    </linearGradient>
+    <pattern id="dots" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#ffffff" opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+
+  <!-- Brand monogram tile -->
+  <g transform="translate(80 245)">
+    <rect width="140" height="140" rx="28" ry="28" fill="#ffffff" opacity="0.12"/>
+    <text x="70" y="100" font-family="Georgia, 'Playfair Display', serif" font-size="76" font-weight="700" fill="#ffffff" text-anchor="middle">BC</text>
+  </g>
+
+  <!-- Wordmark -->
+  <g fill="#ffffff" font-family="Georgia, 'Playfair Display', serif">
+    <text x="260" y="290" font-size="56" font-weight="600">Dr Brahim Cherfia</text>
+    <text x="260" y="350" font-size="32" font-weight="400" opacity="0.85" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">Diabétologue &amp; Médecine Générale — Constantine</text>
+  </g>
+
+  <!-- Trust badges -->
+  <g font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#ffffff">
+    <g transform="translate(260 420)">
+      <rect width="220" height="56" rx="28" ry="28" fill="none" stroke="#ffffff" stroke-opacity="0.4"/>
+      <text x="110" y="36" text-anchor="middle">+10 ans d'expérience</text>
+    </g>
+    <g transform="translate(500 420)">
+      <rect width="230" height="56" rx="28" ry="28" fill="none" stroke="#ffffff" stroke-opacity="0.4"/>
+      <text x="115" y="36" text-anchor="middle">5★ · 15 avis Google</text>
+    </g>
+    <g transform="translate(750 420)">
+      <rect width="200" height="56" rx="28" ry="28" fill="none" stroke="#ffffff" stroke-opacity="0.4"/>
+      <text x="100" y="36" text-anchor="middle">IDF / EASD · DAR</text>
+    </g>
+  </g>
+
+  <!-- URL footer -->
+  <text x="600" y="580" font-family="Inter, sans-serif" font-size="22" fill="#ffffff" opacity="0.7" text-anchor="middle">www.drcherfia.dz · Constantine, Algérie</text>
+</svg>

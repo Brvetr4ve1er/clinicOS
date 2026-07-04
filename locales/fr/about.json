@@ -1,0 +1,19 @@
+{
+  "about.title": "À propos",
+  "about.subtitle": "Une médecine humaine, à votre écoute",
+  "about.doctorName": "Dr Brahim Cherfia",
+  "about.doctorTitle": "Diabétologue & Médecine Générale",
+  "about.cabinetName": "Cabinet de Diabétologie et Médecine Générale Dr CHERFIA B",
+
+  "about.section.bio": "Biographie",
+  "about.section.certifications": "Certifications",
+  "about.section.training": "Formations et congrès",
+  "about.section.philosophy": "Philosophie",
+  "about.section.approach": "Mon approche",
+
+  "about.philosophy.quote": "Je ne traite pas un dossier — j'accompagne une personne.",
+
+  "about.cta.title": "Prêt à prendre soin de votre santé ?",
+  "about.cta.subtitle": "Prenez rendez-vous pour une première consultation.",
+  "about.cta.button": "Prendre rendez-vous"
+}

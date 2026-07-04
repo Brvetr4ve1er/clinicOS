@@ -1,0 +1,49 @@
+{
+  "blog.title": "Éducation Santé",
+  "blog.subtitle": "Comprendre pour mieux vivre",
+  "blog.intro": "Articles rédigés par le Dr Brahim Cherfia pour mieux comprendre le diabète, la nutrition et la santé métabolique.",
+
+  "blog.search.placeholder": "Rechercher un article…",
+  "blog.search.noResults": "Aucun article ne correspond à votre recherche.",
+
+  "blog.filter.all": "Tous",
+  "blog.filter.diabete": "Diabète",
+  "blog.filter.nutrition": "Nutrition",
+  "blog.filter.thyroide": "Thyroïde",
+  "blog.filter.prevention": "Prévention",
+
+  "blog.category.diabete": "Diabète",
+  "blog.category.nutrition": "Nutrition",
+  "blog.category.thyroide": "Thyroïde",
+  "blog.category.prevention": "Prévention",
+
+  "blog.author": "Auteur",
+  "blog.authorName": "Dr Brahim Cherfia",
+  "blog.publishedOn": "Publié le",
+  "blog.updatedOn": "Mis à jour le",
+  "blog.readingTime": "{{minutes}} min de lecture",
+  "blog.readingTimeShort": "{{minutes}} min",
+  "blog.tableOfContents": "Sommaire",
+  "blog.share": "Partager",
+  "blog.shareFacebook": "Partager sur Facebook",
+  "blog.shareWhatsapp": "Partager sur WhatsApp",
+  "blog.copyLink": "Copier le lien",
+  "blog.linkCopied": "Lien copié",
+
+  "blog.related.title": "Articles connexes",
+  "blog.related.subtitle": "Continuez votre lecture",
+  "blog.readMore": "Lire l'article",
+  "blog.readArticle": "Lire l'article",
+  "blog.viewAll": "Voir tous les articles",
+
+  "blog.authorBio.title": "À propos de l'auteur",
+  "blog.authorBio.text": "Dr Brahim Cherfia, diabétologue et médecin généraliste à Constantine. Plus de 10 ans d'expérience dans le suivi du diabète, de l'obésité et des maladies chroniques.",
+  "blog.authorBio.cta": "Prendre rendez-vous",
+
+  "blog.cta.title": "Vous avez des questions ?",
+  "blog.cta.subtitle": "Prenez rendez-vous pour une consultation personnalisée.",
+  "blog.cta.button": "Prendre rendez-vous sur WhatsApp",
+
+  "blog.noPosts": "Aucun article disponible pour le moment.",
+  "blog.backToBlog": "Retour au blog"
+}

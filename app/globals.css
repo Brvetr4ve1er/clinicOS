@@ -1,0 +1,448 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =================================================================================
+   VERDANT — Calm, trustworthy design system for the modern clinic
+   Evergreen primary · terracotta accent (booking-only) · Fraunces + Hanken + Mono
+   ================================================================================= */
+
+@layer base {
+  :root {
+    /* ── Neutrals (warm-paper ivory canvas) ─────────────────────────── */
+    --background:    44 38% 97%;             /* #FBF9F4 ivory */
+    --foreground:    155 14% 12%;            /* #1B2320 ink */
+    --surface:       0 0% 100%;              /* #FFFFFF white card */
+    --surface-alt:   44 38% 95%;             /* slightly deeper ivory for alt sections */
+    --surface-paper: 38 28% 96%;             /* warmer paper for cards on canvas */
+
+    --card:                0 0% 100%;
+    --card-foreground:     155 14% 12%;
+
+    --popover:             0 0% 100%;
+    --popover-foreground:  155 14% 12%;
+
+    /* ── Primary — Evergreen (trust, calm) ──────────────────────────── */
+    --primary:           172 56% 20%;        /* #15514A evergreen */
+    --primary-foreground: 0 0% 100%;
+    --primary-light:     156 27% 89%;        /* #DCEAE4 primary tint */
+    --primary-deep:      172 60% 15%;        /* #0F3D38 hover/press */
+
+    /* ── Accent — Terracotta (RULE OF ONE: booking CTAs only) ───────── */
+    --accent:           17 65% 48%;          /* #C8502C terracotta */
+    --accent-foreground: 0 0% 100%;
+    --accent-light:     17 65% 92%;          /* #F7E6DD accent tint */
+    --accent-deep:      17 70% 39%;          /* #A93D1E hover */
+
+    --secondary:           156 25% 95%;
+    --secondary-foreground: 172 56% 20%;
+
+    --muted:                40 18% 92%;
+    --muted-foreground:     150 5% 38%;       /* #5B655F slate-green muted */
+
+    --destructive:          0 75% 56%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border:               40 25% 87%;       /* #E8E2D5 warm border */
+    --input:                40 25% 87%;
+    --ring:                 172 56% 20%;
+
+    /* ── Slate scale (retained for opacity gradations across UI) ────── */
+    --slate-50:   210 40% 98%;
+    --slate-100:  214 32% 95%;
+    --slate-200:  214 25% 89%;
+    --slate-300:  213 17% 78%;
+    --slate-400:  215 16% 47%;
+    --slate-500:  215 19% 35%;
+    --slate-600:  215 25% 27%;
+    --slate-700:  215 28% 20%;
+    --slate-800:  215 32% 13%;
+    --slate-900:  222 35% 10%;
+
+    /* ── Brand RGB triplets (for rgba() shadow math) ──────────────────── */
+    --rgb-primary: 21 81 74;                  /* #15514A */
+    --rgb-accent:  200 80 44;                 /* #C8502C */
+    --rgb-ink:     27 35 32;                  /* #1B2320 */
+    --brand-pulse: 47 125 91;                 /* #2F7D5B success */
+
+    /* ── Spacing scale (Verdant 4 → 96) ─────────────────────────────── */
+    --s1: 4px;
+    --s2: 8px;
+    --s3: 12px;
+    --s4: 16px;
+    --s5: 24px;
+    --s6: 32px;
+    --s7: 48px;
+    --s8: 64px;
+    --s9: 96px;
+
+    /* ── Radii (Verdant scale: 8 / 12 / 18 / 28 / pill) ─────────────── */
+    --radius:        18px;                    /* default = lg */
+    --radius-sm:     8px;
+    --radius-md:     12px;
+    --radius-lg:     18px;
+    --radius-xl:     28px;
+    --radius-card:   28px;                    /* big content cards */
+    --radius-pill:   9999px;
+
+    /* ── Shadows (warm, ink-tinted) ────────────────────────────────── */
+    --sh-sm: 0 1px 2px rgba(27, 35, 32, 0.06), 0 1px 3px rgba(27, 35, 32, 0.05);
+    --sh-md: 0 4px 12px rgba(27, 35, 32, 0.07), 0 2px 4px rgba(27, 35, 32, 0.05);
+    --sh-lg: 0 18px 40px -12px rgba(21, 81, 74, 0.22), 0 6px 14px rgba(27, 35, 32, 0.06);
+    --sh-accent: 0 6px 16px -4px rgba(200, 80, 44, 0.45);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    @apply scroll-smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Lenis state classes */
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+  html.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+  html.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+  html.lenis-stopped body {
+    overflow: hidden;
+  }
+  html.lenis-scrolling iframe {
+    pointer-events: none;
+  }
+
+  /* ── Warm-paper canvas with subtle radial tints ──────────────────── */
+  body {
+    @apply text-foreground font-sans;
+    font-feature-settings: "rlig" 1, "calt" 1, "ss01" 1;
+    background:
+      radial-gradient(1200px 600px at 85% -5%, hsl(var(--primary-light) / 0.85), transparent 55%),
+      radial-gradient(900px 500px at 0% 100%, hsl(var(--accent-light) / 0.8), transparent 50%),
+      hsl(var(--background));
+    background-attachment: fixed;
+    min-height: 100vh;
+    position: relative;
+  }
+
+  /* Paper grain noise overlay — subtle, fixed, no perf hit */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.32;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.4'/%3E%3C/svg%3E");
+    mix-blend-mode: multiply;
+  }
+
+  /* Site content above noise overlay */
+  body > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  html[dir="rtl"] body {
+    @apply font-arabic;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display text-foreground;
+    letter-spacing: -0.025em;
+    font-weight: 700;
+  }
+
+  ::selection {
+    background: hsl(var(--accent) / 0.18);
+    color: hsl(var(--accent-deep));
+  }
+
+  :focus-visible {
+    @apply outline-none;
+    box-shadow: 0 0 0 4px hsl(var(--ring) / 0.3);
+    border-radius: var(--radius-sm);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+    html.lenis-smooth {
+      scroll-behavior: smooth !important;
+    }
+  }
+}
+
+/* =================================================================================
+   COMPONENT LAYER — semantic class shortcuts
+   ================================================================================= */
+
+@layer components {
+  /* ── Skip link ─────────────────────────────────────────────────────── */
+  .skip-link {
+    @apply sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100]
+           focus:rounded-md focus:bg-primary focus:px-4 focus:py-2 focus:text-primary-foreground;
+  }
+
+  /* ── Section rhythm ────────────────────────────────────────────────── */
+  .section {
+    @apply py-20 md:py-28 relative;
+  }
+  .section-alt {
+    background: hsl(var(--surface-alt));
+  }
+  .section-paper {
+    background: hsl(var(--surface-paper));
+  }
+
+  /* ── Container variants ────────────────────────────────────────────── */
+  .container-narrow {
+    @apply container max-w-3xl;
+  }
+
+  /* ── Type scale (Montserrat display, Inter body, Space Mono labels) ──
+     Montserrat is geometric + wide → heavy weights + tight tracking so it
+     reads confident, not template-generic. */
+  .text-display {
+    font-family: var(--font-montserrat), system-ui, sans-serif;
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    line-height: 1.0;
+    font-size: clamp(2.5rem, 6.5vw, 4.5rem);
+  }
+  .text-display-section {
+    font-family: var(--font-montserrat), system-ui, sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.06;
+    font-size: clamp(1.75rem, 3.5vw, 2.625rem);
+  }
+  .text-display-mega {
+    font-family: var(--font-montserrat), system-ui, sans-serif;
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    line-height: 1.02;
+    font-size: clamp(2.25rem, 5.5vw, 3.875rem);
+  }
+  .text-h1 {
+    font-family: var(--font-montserrat), system-ui, sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+  }
+  .text-h2 {
+    font-family: var(--font-montserrat), system-ui, sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    line-height: 1.16;
+    font-size: clamp(1.375rem, 2.4vw, 1.875rem);
+  }
+  .text-h3 {
+    font-family: var(--font-montserrat), system-ui, sans-serif;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.24;
+    font-size: clamp(1.125rem, 1.5vw, 1.4375rem);
+  }
+  .text-eyebrow {
+    font-family: var(--font-space-mono), ui-monospace, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: hsl(var(--accent-deep));
+    font-weight: 500;
+  }
+  .text-eyebrow-muted {
+    font-family: var(--font-space-mono), ui-monospace, monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: hsl(var(--muted-foreground));
+  }
+  .text-subhead {
+    @apply text-base md:text-lg;
+    color: hsl(var(--muted-foreground));
+    font-weight: 300;
+  }
+
+  /* ── Emphasis span — weight + color (Montserrat is sans, so NO italic;
+     emphasis comes from heavier weight + brand color instead) ───────── */
+  .serif-em {
+    font-family: var(--font-montserrat), system-ui, sans-serif;
+    font-style: normal;
+    color: hsl(var(--primary));
+    font-weight: 800;
+  }
+  .serif-em-accent {
+    font-family: var(--font-montserrat), system-ui, sans-serif;
+    font-style: normal;
+    color: hsl(var(--accent));
+    font-weight: 800;
+  }
+
+  /* ── Hero ambient backdrop (primary radial under hero) ───────────── */
+  .hero-orb {
+    background:
+      radial-gradient(circle at 50% 100%, hsl(var(--primary-light) / 0.65) 0%, transparent 60%);
+  }
+
+  /* ── Dot grain texture (nav pill bg) ───────────────────────────────── */
+  .texture-dot {
+    background-image: radial-gradient(transparent 1px, hsl(var(--border) / 0.4) 1px);
+    background-size: 4px 4px;
+  }
+
+  /* ── Hairline gradient flank (CTA edges) ───────────────────────────── */
+  .hairline-l {
+    background-image: linear-gradient(to left, hsl(var(--border)), transparent);
+  }
+  .hairline-r {
+    background-image: linear-gradient(to right, hsl(var(--border)), transparent);
+  }
+
+  /* ── Shimmer text (locks to brand colors) ──────────────────────────── */
+  .text-shimmer {
+    background-image: linear-gradient(
+      90deg,
+      hsl(var(--muted-foreground)) 0%,
+      hsl(var(--primary)) 40%,
+      hsl(var(--accent)) 55%,
+      hsl(var(--muted-foreground)) 100%
+    );
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: shimmer 3s linear infinite;
+  }
+
+  /* ── Pulse dot with glow ───────────────────────────────────────────── */
+  .pulse-dot {
+    display: inline-block;
+    height: 0.6rem;
+    width: 0.6rem;
+    border-radius: 9999px;
+    background: rgb(var(--brand-pulse));
+    box-shadow: 0 0 12px rgba(47, 125, 91, 0.55);
+    animation: pulse-soft 2.5s ease-in-out infinite;
+  }
+
+  /* ── Marquee row mask ──────────────────────────────────────────────── */
+  .marquee-mask {
+    mask-image: linear-gradient(to right, transparent 0%, #000 8%, #000 92%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 8%, #000 92%, transparent 100%);
+  }
+
+  /* ── Card variants ─────────────────────────────────────────────────── */
+  .card-soft {
+    background: hsl(var(--card));
+    border: 1px solid hsl(var(--border));
+    border-radius: var(--radius-lg);
+    box-shadow: var(--sh-sm);
+  }
+  .card-soft-hover {
+    transition: all 0.22s ease;
+  }
+  .card-soft-hover:hover {
+    box-shadow: var(--sh-lg);
+    transform: translateY(-3px);
+  }
+
+  /* ── Status pill (verbatim from Verdant spec) ────────────────────── */
+  .pill {
+    font-family: var(--font-space-mono), ui-monospace, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+    padding: 5px 12px;
+    border-radius: var(--radius-pill);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .pill-ok      { background: #e4f1ea; color: hsl(155 46% 33%); }
+  .pill-spec    { background: hsl(var(--primary-light)); color: hsl(var(--primary-deep)); }
+  .pill-accent  { background: hsl(var(--accent-light)); color: hsl(var(--accent-deep)); }
+
+  /* ── Scroll-reveal helpers ─────────────────────────────────────────── */
+  [data-reveal] {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  [data-reveal].is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  [data-reveal-stagger] > * {
+    opacity: 0;
+    transform: translateY(14px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  [data-reveal-stagger].is-visible > * {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  [data-reveal-stagger].is-visible > *:nth-child(1) { transition-delay: 0.05s; }
+  [data-reveal-stagger].is-visible > *:nth-child(2) { transition-delay: 0.10s; }
+  [data-reveal-stagger].is-visible > *:nth-child(3) { transition-delay: 0.15s; }
+  [data-reveal-stagger].is-visible > *:nth-child(4) { transition-delay: 0.20s; }
+  [data-reveal-stagger].is-visible > *:nth-child(5) { transition-delay: 0.25s; }
+  [data-reveal-stagger].is-visible > *:nth-child(6) { transition-delay: 0.30s; }
+  [data-reveal-stagger].is-visible > *:nth-child(7) { transition-delay: 0.35s; }
+  [data-reveal-stagger].is-visible > *:nth-child(8) { transition-delay: 0.40s; }
+}
+
+/* =================================================================================
+   UTILITY LAYER
+   ================================================================================= */
+
+@layer utilities {
+  .balance      { text-wrap: balance; }
+  .pretty       { text-wrap: pretty; }
+  .ps-container { @apply ps-4 sm:ps-6 lg:ps-8; }
+  .pe-container { @apply pe-4 sm:pe-6 lg:pe-8; }
+  .tabular      { font-variant-numeric: tabular-nums; }
+
+  /* Optical alignment tweak for the Fraunces display */
+  .optical-display {
+    -webkit-text-stroke: 0.25px transparent;
+  }
+}
+
+/* =================================================================================
+   KEYFRAMES (runtime-independent)
+   ================================================================================= */
+
+@keyframes shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: 0 0; }
+}
+
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%      { opacity: 0.7; transform: scale(1.18); }
+}
+
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(calc(-100% - 1rem)); }
+}
+
+@keyframes blob {
+  0%, 100% { transform: translate(0) scale(1); }
+  33%      { transform: translate(30px, -50px) scale(1.1); }
+  66%      { transform: translate(-20px, 20px) scale(0.9); }
+}

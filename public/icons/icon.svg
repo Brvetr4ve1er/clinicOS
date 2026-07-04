@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Dr Brahim Cherfia — Omni-Diabétologie">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A6B5A"/>
+      <stop offset="100%" stop-color="#0F4A3E"/>
+    </linearGradient>
+    <filter id="soft" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+  <!-- Safe area for maskable: keep content within central 80% (~410x410, centered) -->
+  <rect width="512" height="512" rx="96" ry="96" fill="url(#bg)"/>
+  <!-- Subtle highlight -->
+  <rect x="0" y="0" width="512" height="180" rx="96" ry="96" fill="#ffffff" opacity="0.04"/>
+  <!-- Monogram BC -->
+  <g transform="translate(256 268)" text-anchor="middle" font-family="Georgia, 'Playfair Display', serif">
+    <text x="0" y="0" font-size="220" font-weight="700" fill="#ffffff" letter-spacing="-6" dominant-baseline="middle">BC</text>
+  </g>
+  <!-- Pulse / heartbeat accent line -->
+  <g stroke="#25D366" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+    <path d="M120 412 L180 412 L210 372 L240 452 L272 392 L300 412 L392 412"/>
+  </g>
+</svg>

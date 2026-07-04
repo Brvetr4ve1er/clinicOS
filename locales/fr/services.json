@@ -1,0 +1,29 @@
+{
+  "services.title": "Nos spécialités",
+  "services.subtitle": "Une prise en charge complète de votre santé métabolique",
+
+  "services.sectionWhatIsIt": "Qu'est-ce que c'est",
+  "services.sectionWhenToConsult": "Quand consulter",
+  "services.sectionOurApproach": "Notre approche",
+  "services.sectionRelated": "Services connexes",
+  "services.sectionTestimonial": "Un témoignage",
+  "services.bookForThis": "Prendre rendez-vous pour cette consultation",
+
+  "services.slug.diabete": "Diabète & Glycémie",
+  "services.slug.obesite-nutrition": "Obésité & Nutrition",
+  "services.slug.thyroide": "Thyroïde",
+  "services.slug.maladies-chroniques": "Maladies chroniques",
+  "services.slug.ecg": "ECG & Cardiologie",
+  "services.slug.echographie": "Échographie",
+  "services.slug.suivi-medical": "Suivi médical général",
+  "services.slug.consultation-enfants": "Pédiatrie générale",
+
+  "services.short.diabete": "Diabète",
+  "services.short.obesite-nutrition": "Nutrition",
+  "services.short.thyroide": "Thyroïde",
+  "services.short.maladies-chroniques": "Chroniques",
+  "services.short.ecg": "ECG",
+  "services.short.echographie": "Échographie",
+  "services.short.suivi-medical": "Suivi",
+  "services.short.consultation-enfants": "Pédiatrie"
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Index glycémique">
+  <defs>
+    <linearGradient id="g_Nutrition" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16463F"/>
+      <stop offset="0.55" stop-color="#1E6B57"/>
+      <stop offset="1" stop-color="#3E9476"/>
+    </linearGradient>
+    <radialGradient id="g_Nutrition_glow" cx="0.82" cy="0.18" r="0.9">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#g_Nutrition)"/>
+  <rect width="1200" height="630" fill="url(#g_Nutrition_glow)"/>
+
+  <!-- concentric ring-arches (echo of RingArch), top-right -->
+  <g transform="translate(1130 -40)" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="2">
+    <circle r="120"/><circle r="190"/><circle r="270"/><circle r="360"/>
+  </g>
+
+  <!-- large faint medical motif, centered-right -->
+  <g transform="translate(900 325) scale(1.15)">
+    <path d="M-140,140 C-140,-40 40,-150 150,-150 C150,30 -20,150 -140,140 Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M-110,120 C-40,40 60,-60 130,-130" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- subtle baseline (EKG-style) along the bottom for all covers -->
+  <path d="M0,566 H300 l24,-30 l20,64 l26,-104 l22,74 H560 l24,-44 l20,44 H1200"
+        fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- brand wordmark -->
+  <g transform="translate(64 574)" fill="#FFFFFF">
+    <circle cx="10" cy="-6" r="10" fill="#FFFFFF" fill-opacity="0.9"/>
+    <text x="32" y="0" font-family="'Space Mono', ui-monospace, monospace" font-size="22" letter-spacing="3" fill-opacity="0.92">OMNI-DIABÉTOLOGIE</text>
+  </g>
+</svg>

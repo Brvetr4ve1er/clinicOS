@@ -1,0 +1,29 @@
+{
+  "services.title": "تخصصاتنا",
+  "services.subtitle": "رعاية شاملة لصحتك الأيضية",
+
+  "services.sectionWhatIsIt": "ما هي",
+  "services.sectionWhenToConsult": "متى تستشير",
+  "services.sectionOurApproach": "منهجنا",
+  "services.sectionRelated": "خدمات ذات صلة",
+  "services.sectionTestimonial": "شهادة",
+  "services.bookForThis": "احجز موعدًا لهذه الاستشارة",
+
+  "services.slug.diabete": "السكري ونسبة الجلوكوز",
+  "services.slug.obesite-nutrition": "السمنة والتغذية",
+  "services.slug.thyroide": "الغدة الدرقية",
+  "services.slug.maladies-chroniques": "الأمراض المزمنة",
+  "services.slug.ecg": "تخطيط القلب",
+  "services.slug.echographie": "التصوير بالموجات فوق الصوتية",
+  "services.slug.suivi-medical": "المتابعة الطبية",
+  "services.slug.consultation-enfants": "طب الأطفال",
+
+  "services.short.diabete": "السكري",
+  "services.short.obesite-nutrition": "التغذية",
+  "services.short.thyroide": "الغدة",
+  "services.short.maladies-chroniques": "مزمنة",
+  "services.short.ecg": "تخطيط القلب",
+  "services.short.echographie": "التصوير",
+  "services.short.suivi-medical": "المتابعة",
+  "services.short.consultation-enfants": "الأطفال"
+}

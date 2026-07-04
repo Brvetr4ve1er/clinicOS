@@ -1,0 +1,49 @@
+{
+  "blog.title": "التثقيف الصحي",
+  "blog.subtitle": "افهم لتعيش أفضل",
+  "blog.intro": "مقالات بقلم الدكتور إبراهيم شرفية لفهم أفضل للسكري والتغذية والصحة الأيضية.",
+
+  "blog.search.placeholder": "ابحث عن مقال…",
+  "blog.search.noResults": "لا يوجد مقال يطابق بحثك.",
+
+  "blog.filter.all": "الكل",
+  "blog.filter.diabete": "السكري",
+  "blog.filter.nutrition": "التغذية",
+  "blog.filter.thyroide": "الغدة الدرقية",
+  "blog.filter.prevention": "الوقاية",
+
+  "blog.category.diabete": "السكري",
+  "blog.category.nutrition": "التغذية",
+  "blog.category.thyroide": "الغدة الدرقية",
+  "blog.category.prevention": "الوقاية",
+
+  "blog.author": "الكاتب",
+  "blog.authorName": "د. إبراهيم شرفية",
+  "blog.publishedOn": "نُشر في",
+  "blog.updatedOn": "آخر تحديث",
+  "blog.readingTime": "{{minutes}} دقيقة قراءة",
+  "blog.readingTimeShort": "{{minutes}} د",
+  "blog.tableOfContents": "المحتويات",
+  "blog.share": "مشاركة",
+  "blog.shareFacebook": "شارك على فيسبوك",
+  "blog.shareWhatsapp": "شارك على واتساب",
+  "blog.copyLink": "نسخ الرابط",
+  "blog.linkCopied": "تم نسخ الرابط",
+
+  "blog.related.title": "مقالات ذات صلة",
+  "blog.related.subtitle": "تابع قراءتك",
+  "blog.readMore": "اقرأ المقال",
+  "blog.readArticle": "اقرأ المقال",
+  "blog.viewAll": "عرض جميع المقالات",
+
+  "blog.authorBio.title": "عن الكاتب",
+  "blog.authorBio.text": "د. إبراهيم شرفية، طبيب السكري والطب العام في قسنطينة. أكثر من 10 سنوات من الخبرة في متابعة السكري والسمنة والأمراض المزمنة.",
+  "blog.authorBio.cta": "احجز موعدًا",
+
+  "blog.cta.title": "لديك أسئلة؟",
+  "blog.cta.subtitle": "احجز موعدًا لاستشارة شخصية.",
+  "blog.cta.button": "احجز موعدًا عبر واتساب",
+
+  "blog.noPosts": "لا توجد مقالات متاحة حاليًا.",
+  "blog.backToBlog": "العودة إلى المدونة"
+}

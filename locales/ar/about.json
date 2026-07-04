@@ -1,0 +1,19 @@
+{
+  "about.title": "نبذة عنا",
+  "about.subtitle": "طب إنساني، يصغي إليك",
+  "about.doctorName": "د. إبراهيم شرفية",
+  "about.doctorTitle": "طبيب السكري والطب العام",
+  "about.cabinetName": "عيادة الدكتور شرفية إبراهيم للسكري والفحوصات العامة",
+
+  "about.section.bio": "السيرة الذاتية",
+  "about.section.certifications": "الشهادات",
+  "about.section.training": "التكوينات والمؤتمرات",
+  "about.section.philosophy": "الفلسفة",
+  "about.section.approach": "منهجي",
+
+  "about.philosophy.quote": "لا أعالج ملفًا — بل أرافق شخصًا.",
+
+  "about.cta.title": "هل أنت مستعد للاعتناء بصحتك؟",
+  "about.cta.subtitle": "احجز موعدًا لاستشارة أولى.",
+  "about.cta.button": "احجز موعدًا"
+}
