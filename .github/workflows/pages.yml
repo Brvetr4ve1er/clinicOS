@@ -1,0 +1,69 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Prevent overlapping deploys — cancel in-flight if a new push arrives.
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+env:
+  # /clinicOS/ subpath because the site lives at
+  # https://<owner>.github.io/clinicOS/. Set to "" if you later attach a custom
+  # domain at the root (drcherfia.dz) — then also update NEXT_PUBLIC_SITE_URL.
+  NEXT_PUBLIC_BASE_PATH: /clinicOS
+  NEXT_PUBLIC_SITE_URL: https://brvetr4ve1er.github.io/clinicOS
+  NEXT_STATIC_EXPORT: "1"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build static export
+        run: npm run build
+
+      - name: Ensure .nojekyll ships + strip unused SW leftovers
+        run: |
+          touch out/.nojekyll
+          # PWA is disabled for static export, but next-pwa still emits these
+          # files. Remove to avoid stale-cache confusion on a subpath deploy.
+          rm -f out/sw.js out/sw.js.map out/workbox-*.js out/workbox-*.js.map out/fallback-*.js
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,6 +1,10 @@
 /** @type {import('next-sitemap').IConfig} */
+const isStaticExport = process.env.NEXT_STATIC_EXPORT === "1";
+
 module.exports = {
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://www.drcherfia.dz",
+  // Static export writes to /out; server build writes to /public.
+  ...(isStaticExport && { outDir: "out" }),
   generateRobotsTxt: true,
   generateIndexSitemap: false,
   sitemapSize: 7000,

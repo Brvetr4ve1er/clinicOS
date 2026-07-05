@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowRight, Calendar, Clock } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
-import { cn, formatDateFr, formatDateAr } from "@/lib/utils";
+import { cn, formatDateFr, formatDateAr, withBasePath } from "@/lib/utils";
 import type { PostMeta } from "@/lib/data/posts";
 import { getBlogCover } from "@/lib/data/assets";
 
@@ -43,7 +43,7 @@ export function PostCard({ post, locale = "fr", className }: PostCardProps) {
         <div className="relative aspect-[16/9] w-full overflow-hidden bg-primary-light">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={cover}
+            src={withBasePath(cover)}
             alt=""
             loading="lazy"
             className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
